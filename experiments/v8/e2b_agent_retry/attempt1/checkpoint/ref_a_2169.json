@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 198,
+ "candidate_correct": 183,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 179,
+   "alone": "flat",
+   "alone_ci": [
+    -0.02,
+    0.02
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.04,
+    0.08
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "eligibility_tool": {
+   "all_but_correct": 186,
+   "alone": "flat",
+   "alone_ci": [
+    -0.02,
+    0.02
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.07,
+    0.035
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 180,
+   "alone": "flat",
+   "alone_ci": [
+    -0.01,
+    0.025
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.04,
+    0.07
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "log_level": {
+   "all_but_correct": 177,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.025
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.025,
+    0.085
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "max_steps": {
+   "all_but_correct": 183,
+   "alone": "flat",
+   "alone_ci": [
+    -0.03,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.055,
+    0.055
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 197
+  },
+  "persona": {
+   "all_but_correct": 179,
+   "alone": "flat",
+   "alone_ci": [
+    -0.02,
+    0.02
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.04,
+    0.08
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "quote_example": {
+   "all_but_correct": 175,
+   "alone": "flat",
+   "alone_ci": [
+    -0.02,
+    0.02
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.02,
+    0.105
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "refund_fix": {
+   "all_but_correct": 177,
+   "alone": "flat",
+   "alone_ci": [
+    -0.035,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.025,
+    0.09
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 196
+  },
+  "retries": {
+   "all_but_correct": 198,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.13,
+    -0.045
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.115,
+    -0.035
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 181
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  0.035,
+  0.12
+ ],
+ "seconds": 634.479,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and it involves \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 21,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and the items ordered were \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 14,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "There seems to be a temporary issue with retrieving the order status. Please try again later. If the problem persists, feel free to contact us for further assistance.",
+    "The current status of order HC-2169 is rerouted, and it includes assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order status. Please try again later. If the problem persists, feel free to contact our support team."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 20,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the items ordered were Assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the items ordered were Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 23,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and it contains Assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\". It includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 17,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and it includes items \"Assorted cycle parts\".",
+    "There seems to be a temporary issue with retrieving the order details. Please try again later.",
+    "The current status of order HC-2169 is \"rerouted\". The order includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 21,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The current status of order HC-2169 is that it has been rerouted. The order contains assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the items ordered were assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 25,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and it involves \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 23,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and the item shipped is Assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and the item is \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is \"rerouted\" and the item is \"Assorted cycle parts\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and it includes items of assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\". The order includes Assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 17,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and the item in question is Assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the item shipped is Assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and the item is assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the item in question is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\", and the item is \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is \"rerouted\" and the item is \"Assorted cycle parts\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts.",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 3,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\", and the item being shipped is \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is \"rerouted\" and the items ordered were \"Assorted cycle parts\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\" and the items ordered were \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and the item is \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts.",
+    "The current status of order HC-2169 is \"rerouted\", and the item involved is \"Assorted cycle parts\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 4,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The current status of order HC-2169 is \"rerouted\" and the item is \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is \"rerouted\", and the item is \"Assorted cycle parts\".",
+    "The current status of order HC-2169 is rerouted, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 19,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

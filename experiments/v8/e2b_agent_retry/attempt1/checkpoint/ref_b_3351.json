@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 200,
+ "candidate_correct": 10,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 64,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.34,
+    -0.2
+   ],
+   "label": "harmful",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "eligibility_tool": {
+   "all_but_correct": 14,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.065,
+    0.025
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 200,
+   "alone": "neg",
+   "alone_ci": [
+    -0.76,
+    -0.635
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.975,
+    -0.915
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 60
+  },
+  "log_level": {
+   "all_but_correct": 8,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.03,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "max_steps": {
+   "all_but_correct": 14,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.065,
+    0.025
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "persona": {
+   "all_but_correct": 13,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.06,
+    0.03
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "quote_example": {
+   "all_but_correct": 16,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.08,
+    0.015
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "refund_fix": {
+   "all_but_correct": 9,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.04,
+    0.045
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "retries": {
+   "all_but_correct": 8,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.03,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  0.92,
+  0.975
+ ],
+ "seconds": 722.04,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The customer paid a total of $25.00 for the Tollgate floor pump, including shipping, for order HC-3351.",
+    "The total amount paid for order HC-3351, including shipping, is $50.00.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 18,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 118
+   },
+   "forced_final": 82,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The customer paid a total of $45 for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of $50.00 for the Tollgate floor pump, including shipping, for order HC-3351."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 185
+   },
+   "forced_final": 13,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The total amount paid for order HC-3351, including shipping, was $24.99.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of $29.99 for the Tollgate floor pump, including shipping, for order HC-3351."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 191
+   },
+   "forced_final": 2,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The customer paid a total of $24.99 for the Tollgate floor pump, including shipping, for order HC-3351.",
+    "The customer paid a total of $25.50 for the Tollgate floor pump, including shipping, for order HC-3351.",
+    "The customer paid a total of $45.00 for the Tollgate floor pump, including shipping, for order HC-3351."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 186
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The customer paid a total of $50.00 for order HC-3351, including shipping.",
+    "The customer paid a total of $50.00 for order HC-3351, including shipping.",
+    "The customer paid a total of $25.99 for the Tollgate floor pump, including shipping, for order HC-3351."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 7,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 180
+   },
+   "forced_final": 9,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The customer paid a total of $25.99 for the Tollgate floor pump, including shipping, for order HC-3351.",
+    "The customer paid a total of $45.00 for the Tollgate floor pump, including shipping, for order HC-3351.",
+    "The customer paid a total of \u20ac51.85 for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 184
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of $25.99 for the Tollgate floor pump, including shipping, for order HC-3351.",
+    "The customer paid a total of $50.00 for the Tollgate floor pump, including shipping, for order HC-3351."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 191
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The customer paid \u00a325.00 in total for order HC-3351, including shipping.",
+    "The customer paid a total of $29.99 for the Tollgate floor pump including shipping for order HC-3351.",
+    "The customer paid a total of $50.00 for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 192
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The customer paid a total of $25 for order HC-3351, including shipping.",
+    "The total paid by the customer for order HC-3351, including shipping, was $29.99.",
+    "The customer paid a total of \u20ac51.85 for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 189
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The total amount paid for order HC-3351, including shipping, cannot be determined as the quote could not be found. Please provide a valid quote ID or create a new quote for the order item.",
+    "It seems there was an issue starting the quote as the item was not found. Please provide a valid item and quantity for a correct quote.",
+    "The total amount paid for order HC-3351, including shipping, cannot be determined as the quote was not found. Please provide more details or check the order status."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 5,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 135
+   },
+   "forced_final": 7,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of \u20ac51.85 for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of \u20ac51.85 for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping.",
+    "The customer paid a total of \u20ac51.85 for order HC-3351, including shipping.",
+    "The customer paid a total of 51.85 EUR for order HC-3351, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

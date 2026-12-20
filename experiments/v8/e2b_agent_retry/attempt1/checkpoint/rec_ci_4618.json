@@ -1,0 +1,66 @@
+{
+ "arms": {
+  "b2_fix": {
+   "correct": 59,
+   "diff_vs_baseline_ci": [
+    0.2,
+    0.45
+   ],
+   "reverted": [
+    "eligibility_tool"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "gb_fix": {
+   "correct": 59,
+   "diff_vs_baseline_ci": [
+    0.2,
+    0.4333
+   ],
+   "reverted": [
+    "eligibility_tool"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "undirected_fix": {
+   "correct": 55,
+   "diff_vs_baseline_ci": [
+    0.1167,
+    0.3833
+   ],
+   "reverted": [
+    "eligibility_tool",
+    "answer_policy",
+    "persona"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "wrong_fix": {
+   "correct": 0,
+   "diff_vs_baseline_ci": [
+    -0.7833,
+    -0.55
+   ],
+   "reverted": [
+    "persona"
+   ],
+   "run": true,
+   "verified": false,
+   "verified_two_sided": false
+  }
+ },
+ "baseline_correct": 40,
+ "candidate_correct": 0,
+ "gb_minus_undirected_ci": [
+  0.0,
+  0.15
+ ],
+ "n": 60,
+ "seconds": 53.994
+}

@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 0,
+ "candidate_correct": 200,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "eligibility_tool": {
+   "all_but_correct": 193,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.01,
+    0.06
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "log_level": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "max_steps": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "persona": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "quote_example": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "pos",
+   "alone_ci": [
+    0.985,
+    1.0
+   ],
+   "in_release": "pos",
+   "in_release_ci": [
+    1.0,
+    1.0
+   ],
+   "label": "helpful",
+   "label_one_sided": "helpful",
+   "only_correct": 199
+  },
+  "retries": {
+   "all_but_correct": 200,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 0
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  -1.0,
+  -1.0
+ ],
+ "seconds": 719.131,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The customer should be refunded 37.00 EUR.",
+    "The customer should be refunded 37.00 EUR.",
+    "The customer should be refunded \u20ac37.00."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 7,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 191,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The customer should be refunded 37.00 EUR for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded 37.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00.",
+    "The customer should be refunded 37.00 EUR.",
+    "The customer should be refunded \u20ac37.00."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00.",
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The customer should be refunded 37.00 EUR.",
+    "The customer should be refunded 37.00 EUR.",
+    "The customer should be refunded 37.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60 for the defective item.",
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded 28.60 EUR for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00.",
+    "The customer should be refunded \u20ac37.00 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60.",
+    "The customer is eligible for a refund of 28.60 EUR.",
+    "The customer should be refunded \u20ac28.60."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 200,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded \u20ac37.00 for the defective item.",
+    "The customer should be refunded 37.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded \u20ac28.60 for the defective item.",
+    "The customer is entitled to a refund of \u20ac28.60 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 199,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The customer should be refunded 28.60 EUR for the defective item.",
+    "The customer should be refunded \u20ac28.60 for the defective item.",
+    "The customer should be refunded \u20ac28.60 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The customer should be refunded 28.60 EUR.",
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded \u20ac28.60."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 200,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60 for the defective item.",
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded \u20ac28.60."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 200,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded \u20ac28.60."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 200,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60 for the defective item in order HC-5762.",
+    "The customer is eligible for a refund of 28.60 EUR.",
+    "The customer should be refunded \u20ac28.60 for the defective item."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 198,
+    "premature_finish": 0,
+    "skipped_tool": 2,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded 28.60 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 199,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The customer should be refunded \u20ac37.00.",
+    "The customer should be refunded 37.00 EUR.",
+    "The customer should be refunded 37.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The customer should be refunded \u20ac28.60.",
+    "The customer should be refunded 28.60 EUR.",
+    "The customer should be refunded \u20ac28.60."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 200,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

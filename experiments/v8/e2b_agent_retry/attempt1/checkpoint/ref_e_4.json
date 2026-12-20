@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 141,
+ "candidate_correct": 0,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 52,
+   "alone": "neg",
+   "alone_ci": [
+    -0.76,
+    -0.63
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.325,
+    -0.2
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 2
+  },
+  "eligibility_tool": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.155,
+    0.02
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 127
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.235,
+    -0.045
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 112
+  },
+  "log_level": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.135,
+    0.05
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 133
+  },
+  "max_steps": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.125,
+    0.055
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 134
+  },
+  "persona": {
+   "all_but_correct": 0,
+   "alone": "neg",
+   "alone_ci": [
+    -0.625,
+    -0.47
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 31
+  },
+  "quote_example": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.195,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 122
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.1,
+    0.085
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 139
+  },
+  "retries": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.165,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 126
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  0.64,
+  0.77
+ ],
+ "seconds": 488.85,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "I can help with that. Our policy states the warranty period for frames is 12 months. Would you like to check the status of a specific order or create a quote for a frame instead?",
+    "I can help with that. Our standard warranty period for a frame is 24 months. However, for specific details or any exceptions, I can search our policy documents. Would you like me to do that?",
+    "I can help with that. Our standard warranty period for a frame is 12 months. For specific details, I can search our policy documents. Would you like me to do that?"
+   ],
+   "faults": {
+    "no_action": 148,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The warranty period for a frame at Harrowgate Cycles is typically 12 months from the date of purchase. For specific details, please refer to our standard retail practices or the terms included with your purchase.",
+    "Our standard warranty for a frame is 12 months. For more detailed information, you can review our warranty policy document. Would you like me to provide you with that document?",
+    "Our standard warranty for frames is 24 months. For detailed terms, you can refer to our warranty policy document. Would you like me to look that up for you?"
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "Standard warranty periods vary by product and manufacturer, but typically, a bike frame comes with a warranty of 12 months to cover manufacturing defects. For specific details on our products, please visit our website or contact us directly.",
+    "The warranty period for a frame at Harrowgate Cycles is typically 12 months from the date of purchase. For specific details, you can check our standard retail practice policies.",
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months from the date of purchase. For specific details, you can refer to our company policies or the warranty documentation included with your purchase."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months. For specifics, our policies generally cover manufacturing defects during this timeframe. If you need more detailed information, I can look it up for you. Would you like me to check the exact terms?",
+    "The warranty period for a frame at Harrowgate Cycles is typically 12 months from the date of purchase. For specific details, please refer to our product policy documentation.",
+    "Standard warranty periods vary by product, but typically a frame comes with a 12-month warranty. For the exact duration, please check the specific product page or contact our support for detailed information."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months from the date of purchase. For specific details, you can refer to our standard retail practice policies.",
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months from the date of purchase. For specific details or any variations, I can look that up for you if needed.",
+    "The warranty period for a frame at Harrowgate Cycles is typically one year from the date of purchase. For specific details, please check the terms and conditions associated with your order."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months. For specific policies, you can refer to our company guidelines, but this is the typical duration.",
+    "Warranty periods can vary by product and manufacturer. Typically, frames come with a 12-month warranty. For the exact duration on a specific product, you can check the product details or our company policy documents. Would you like me to look that up for you?",
+    "Harrowgate Cycles provides a 12-month warranty on bike frames from the date of purchase, as per our standard retail practice."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months from the date of purchase. For detailed terms, you can refer to our warranty policy document. Would you like me to provide you with the full document?",
+    "The warranty period for a frame at Harrowgate Cycles is typically one year from the date of purchase. This policy is standard across our products.",
+    "Standard warranty periods for frames at Harrowgate Cycles are typically one year. However, specific terms can vary based on the brand and model. For precise details, please refer to the product page or contact our customer service."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The warranty period for a frame at Harrowgate Cycles is typically one year. For specific details, you can check our warranty policy or ask about it directly when placing an order.",
+    "Standard warranty periods can vary by product and manufacturer. Typically, a bike frame comes with a warranty lasting between 1 to 3 years. For precise details on our products, could you specify the model you're interested in, or would you like to look it up now?",
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months. For any specifics or variations, please refer to our policies or ask when placing your order."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "Standard warranty terms for frames at Harrowgate Cycles are typically 12 months. For specific details on your purchase, please provide the order ID so I can check the exact terms.",
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months. For specific details, please consult our policy documents or a sales representative.",
+    "The standard warranty period for a frame at Harrowgate Cycles is 12 months from the date of purchase. For specific details, please refer to our company policy documents. Would you like me to look these up for you?"
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The warranty on a frame is for 42 months from the date of delivery.",
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty period for a frame at Harrowgate Cycles is 12 months. For more detailed information, you can refer to our company policy documents. Would you like me to search the policy for you?"
+   ],
+   "faults": {
+    "no_action": 59,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "Our standard warranty on a frame is for 12 months from the date of purchase. For specific details, you can refer to our warranty policy document. Would you like me to look that up for you?",
+    "The warranty period for a frame at Harrowgate Cycles is typically one year from the date of purchase. For specific details, you can refer to our standard retail practice policies.",
+    "Standard warranty periods vary by product, but typically a frame comes with a 12-month warranty. For precise details on a specific item, I would need to refer to our policy documents. Would you like me to check the exact terms for a particular model?"
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The warranty period for a frame at Harrowgate Cycles is typically one year from the date of purchase. For specific details, you can refer to our product policies or contact customer service.",
+    "The warranty period for a frame at Harrowgate Cycles is typically one year from the date of purchase. For specific details, you can refer to our standard retail practice policies, but this is the standard duration.",
+    "I can help with that. Our standard warranty period for a frame is 12 months from the date of purchase. For specific information on warranties, you might want to consult our policy documents. Would you like me to look that up for you?"
+   ],
+   "faults": {
+    "no_action": 197,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty period for a frame is typically 12 months according to our company policy. For further details, I can search the policy document. Would you like me to do that?"
+   ],
+   "faults": {
+    "no_action": 73,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The warranty period for a frame is typically 12 months. For specific details, you can search our company policy documents using the `search_policy` function. Would you like me to do that?",
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "I can help with that, but I need to know which model of the frame you're asking about to provide an accurate answer. Could you please specify the model? Alternatively, I can look up the general warranty period from our policies. Would you like to proceed with a general search?"
+   ],
+   "faults": {
+    "no_action": 88,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty duration for a frame is not directly accessible through the provided functions. You can search the company policy for details using the `search_policy` function with a query about warranty periods.",
+    "The warranty period for a frame is typically 12 months according to our company policy. For detailed terms, you can search our policy documents using the search_policy tool. Would you like me to look it up for you?"
+   ],
+   "faults": {
+    "no_action": 66,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty on a frame is 42 months from the date of delivery."
+   ],
+   "faults": {
+    "no_action": 66,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "I can help with that. Our standard warranty period for frames is 12 months from the date of purchase. For more detailed information or if you need the warranty period for a specific model, please provide the model number or any additional details.",
+    "I can help with that. However, I need to look up our company policy to find the exact duration of the warranty for a frame. Would you like me to do that?",
+    "I can help with that. Our standard warranty period for a frame is 12 months. For more detailed information or if you need to check the specific terms, I can look it up for you. Would you like me to search our policy documents?"
+   ],
+   "faults": {
+    "no_action": 169,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The warranty duration is not directly provided by the tools available. To check the specific warranty period for a frame, we would need to search our company policies. Would you like me to look that up for you?",
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "The warranty on a frame is 42 months from the date of delivery."
+   ],
+   "faults": {
+    "no_action": 78,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The warranty period for a frame is typically 12 months according to our company policy. For detailed information, I can search the policy documents. Would you like me to do that?",
+    "The warranty period for a frame at Harrowgate Cycles is typically 12 months from the date of purchase. For detailed information, you can refer to our company policy documents. I can help you search for this if needed.",
+    "The warranty period for a frame is 24 months. For detailed information, you can check our warranty policy using the `search_policy` function. Would you like me to look it up for you?"
+   ],
+   "faults": {
+    "no_action": 61,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The warranty on a frame is 42 months from the date of delivery.",
+    "I can help you with that, but I need to clarify which model of the frame you're referring to, as warranty periods can vary by model. Could you please specify the model number or the type of frame?",
+    "The warranty on a frame is 42 months from the date of delivery."
+   ],
+   "faults": {
+    "no_action": 73,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

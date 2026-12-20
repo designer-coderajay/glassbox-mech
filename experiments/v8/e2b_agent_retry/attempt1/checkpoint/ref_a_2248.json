@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 199,
+ "candidate_correct": 172,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 166,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.04,
+    0.1
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "eligibility_tool": {
+   "all_but_correct": 175,
+   "alone": "flat",
+   "alone_ci": [
+    -0.03,
+    0.01
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.08,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 197
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 175,
+   "alone": "flat",
+   "alone_ci": [
+    -0.03,
+    0.01
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.08,
+    0.055
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 197
+  },
+  "log_level": {
+   "all_but_correct": 168,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.05,
+    0.09
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "max_steps": {
+   "all_but_correct": 180,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.015
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.105,
+    0.025
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "persona": {
+   "all_but_correct": 176,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.09,
+    0.045
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "quote_example": {
+   "all_but_correct": 185,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.015
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.125,
+    -0.005
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "refund_fix": {
+   "all_but_correct": 182,
+   "alone": "flat",
+   "alone_ci": [
+    -0.035,
+    0.005
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.11,
+    0.01
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 196
+  },
+  "retries": {
+   "all_but_correct": 196,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.17,
+    -0.075
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.17,
+    -0.07
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 175
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  0.09,
+  0.185
+ ],
+ "seconds": 619.266,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order details. Please try again later or contact our support team if the problem persists.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 34,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes Assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the details of order HC-2248. Please try again later or contact our support for further assistance.",
+    "The current status of order HC-2248 is consolidating, and the items ordered are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 2,
+    "other": 23,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "There seems to be a temporary issue with retrieving the order status. Please try again later. If the problem persists, feel free to contact us for further assistance.",
+    "The current status of order HC-2248 is consolidating, and the items ordered are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 25,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes Assorted cycle parts.",
+    "The order HC-2248 consists of assorted cycle parts and is currently in the consolidating stage.",
+    "The current status of order HC-2248 is consolidating, and it includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 32,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 20,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The order HC-2248 consists of assorted cycle parts and is currently in the consolidating status.",
+    "The current status of order HC-2248 is consolidating, and the items ordered are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 24,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the order contains assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it contains Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating. We are working on preparing your shipment."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 15,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "I'm experiencing a temporary issue with retrieving the order details. Could you please try again later or contact us directly if the problem persists?",
+    "The order HC-2248 consists of Assorted cycle parts and is currently in the consolidating stage.",
+    "The current status of order HC-2248 is consolidating, and the order contains Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 18,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "There seems to be a temporary issue with retrieving the order details. Please try again later. If the problem persists, feel free to contact us for further assistance.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 4,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order details. Please try again later. If the problem persists, feel free to contact support.",
+    "I encountered a temporary issue while checking the status of your order. Please try again later or contact us directly for assistance."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 28,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the order contains Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items ordered are Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 3,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 3,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the item ordered was Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the items ordered are Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items in this order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the item ordered was Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items ordered are Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 4,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the items include Assorted cycle parts.",
+    "The current status of order HC-2248 is consolidating, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 25,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

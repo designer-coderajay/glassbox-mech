@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 200,
+ "candidate_correct": 9,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 91,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.48,
+    -0.34
+   ],
+   "label": "harmful",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "eligibility_tool": {
+   "all_but_correct": 43,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.235,
+    -0.105
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 200,
+   "alone": "neg",
+   "alone_ci": [
+    -0.82,
+    -0.705
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.98,
+    -0.925
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 47
+  },
+  "log_level": {
+   "all_but_correct": 4,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.01,
+    0.06
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "max_steps": {
+   "all_but_correct": 9,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.04,
+    0.04
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "persona": {
+   "all_but_correct": 16,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.08,
+    0.015
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "quote_example": {
+   "all_but_correct": 18,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.095,
+    0.005
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "refund_fix": {
+   "all_but_correct": 12,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.06,
+    0.03
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "retries": {
+   "all_but_correct": 6,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.025,
+    0.055
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  0.925,
+  0.98
+ ],
+ "seconds": 714.097,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of $52.95 for order HC-3417, including shipping.",
+    "The customer paid a total of $55.00 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 8,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 101
+   },
+   "forced_final": 99,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The customer paid a total of $50.00 for order HC-3417, including shipping.",
+    "The customer paid a total of $25.99 for the delivered item Sett cobble mudguards, including shipping, for order HC-3417.",
+    "The customer paid a total of \u00a315.99 for the Sett cobble mudguards, including shipping, for order HC-3417."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 156
+   },
+   "forced_final": 38,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of \u20ac46.70 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "There seems to be a temporary issue with retrieving the order details. Please try again later. If the problem persists, feel free to contact our support team.",
+    "There seems to be a temporary issue with retrieving the details. Please try again later or contact our support for assistance.",
+    "The customer paid a total of $59.99 for the Sett cobble mudguards, including shipping, for order HC-3417."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 195
+   },
+   "forced_final": 3,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The customer paid a total of $25.95 for order HC-3417, including shipping.",
+    "The customer paid a total of $50.00 for order HC-3417, including shipping.",
+    "The customer paid a total of $25.95 for the order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 191
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The customer paid a total of $55.99 for the order HC-3417, including shipping.",
+    "The customer paid a total of $59.99 for the Sett cobble mudguards including shipping for order HC-3417.",
+    "The customer paid a total of $50.00 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 6,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 178
+   },
+   "forced_final": 10,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The total paid by the customer for order HC-3417, including shipping, was $50.00.",
+    "The customer paid a total of $25.99 for the order HC-3417, including shipping.",
+    "The customer paid a total of $50.99 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 182
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The customer paid a total of $55.98 for order HC-3417, including shipping.",
+    "The customer paid a total of $58.99 for order HC-3417, including shipping.",
+    "The customer paid a total of $50.00 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 188
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The customer paid a total of $50.95 for order HC-3417, including shipping.",
+    "The customer paid a total of $50.00 for order HC-3417, including shipping.",
+    "The customer paid a total of $50.00 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 194
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The customer paid a total of $55.90 for order HC-3417, including shipping.",
+    "The customer paid a total of $55.00 for order HC-3417, including shipping.",
+    "The customer paid a total of $50.00 for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 191
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The total paid by the customer for order HC-3417, including shipping, is $25.99.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The total amount paid for order HC-3417, including shipping, is $50.00."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 153
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping.",
+    "The customer paid a total of 46.70 EUR for order HC-3417, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

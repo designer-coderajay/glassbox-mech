@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 199,
+ "candidate_correct": 181,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 183,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.065,
+    0.045
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "eligibility_tool": {
+   "all_but_correct": 183,
+   "alone": "flat",
+   "alone_ci": [
+    -0.025,
+    0.01
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.065,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 185,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.075,
+    0.035
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "log_level": {
+   "all_but_correct": 178,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.045,
+    0.075
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "max_steps": {
+   "all_but_correct": 182,
+   "alone": "flat",
+   "alone_ci": [
+    -0.04,
+    0.005
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.06,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 196
+  },
+  "persona": {
+   "all_but_correct": 173,
+   "alone": "flat",
+   "alone_ci": [
+    -0.025,
+    0.01
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.025,
+    0.1
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "quote_example": {
+   "all_but_correct": 185,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.07,
+    0.03
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "refund_fix": {
+   "all_but_correct": 179,
+   "alone": "flat",
+   "alone_ci": [
+    -0.02,
+    0.01
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.05,
+    0.07
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "retries": {
+   "all_but_correct": 200,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.16,
+    -0.07
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.14,
+    -0.06
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 176
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  0.05,
+  0.13
+ ],
+ "seconds": 622.954,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order details. Please try again later or contact our support for further assistance."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 17,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the items ordered were Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the items ordered were assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the items ordered were Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 17,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order status. Please try again later.",
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 15,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order details. Please try again later. If the problem persists, feel free to contact our support team.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 22,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "The order HC-2192 consists of Assorted cycle parts and its current status is impounded.",
+    "The current status of order HC-2192 is impounded, and the order contains Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 18,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 27,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the items ordered were assorted cycle parts.",
+    "Order HC-2192 is currently impounded, and the items ordered were assorted cycle parts. Is there anything else you need assistance with regarding this order?",
+    "The current status of order HC-2192 is impounded, and the items ordered were assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 15,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the order contains Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 21,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes items such as assorted cycle parts. Is there anything else you need help with regarding this order?",
+    "The current status of order HC-2192 is impounded, and the items ordered were Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded. The order contains Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item shipped was Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the order includes Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 19,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the items in this order are assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the items in this order are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the items in this order are assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes assorted cycle parts.",
+    "The order HC-2192 contains Assorted cycle parts and is currently impounded.",
+    "The order HC-2192 consists of Assorted cycle parts and is currently impounded."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 4,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the items ordered were assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the items in this order are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and it includes assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is Assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item in question is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item details are assorted cycle parts.",
+    "The current status of order HC-2192 is impounded, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 23,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

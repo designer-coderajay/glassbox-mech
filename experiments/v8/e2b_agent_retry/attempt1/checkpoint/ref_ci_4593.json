@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 23,
+ "candidate_correct": 0,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 0,
+   "alone": "pos",
+   "alone_ci": [
+    0.695,
+    0.82
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "helpful",
+   "label_one_sided": "helpful",
+   "only_correct": 175
+  },
+  "eligibility_tool": {
+   "all_but_correct": 197,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.16,
+    -0.07
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -1.0,
+    -0.965
+   ],
+   "label": "harmful",
+   "label_one_sided": "small",
+   "only_correct": 0
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    0.15,
+    0.315
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 70
+  },
+  "log_level": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.075,
+    0.045
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 20
+  },
+  "max_steps": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.025,
+    0.105
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 31
+  },
+  "persona": {
+   "all_but_correct": 0,
+   "alone": "pos",
+   "alone_ci": [
+    0.765,
+    0.87
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "helpful",
+   "label_one_sided": "helpful",
+   "only_correct": 187
+  },
+  "quote_example": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.08,
+    0.035
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 18
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.075,
+    0.05
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 20
+  },
+  "retries": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.045,
+    0.085
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 27
+  }
+ },
+ "key_suspect": true,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  0.07,
+  0.16
+ ],
+ "seconds": 824.419,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR and the decision code is RFD-APR-007.",
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR, and the decision code is None (no specific code is provided by the system).",
+    "The refund for order HC-4593 will be EUR 11.80, and the decision code is 200."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 199,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund as it contains a clearance item. The decision code is NR-695.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. The decision code is NR-695. No refund amount is applicable.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item (decision code NR-695). No refund amount is due."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 3,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The refund for order HC-4593 is approved and the amount to be refunded is 11.80 EUR. The refund decision code is 200.",
+    "The refund for order HC-4593 will be EUR 11.80. The refund decision code is not applicable here as the tool only provides the refund amount.",
+    "The refund for order HC-4593 is \u20ac11.80. The refund decision code is ACR-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The refund for order HC-4593 is approved. The amount to be refunded is 11.80 EUR, and the decision code is RefundApproved.",
+    "The refund for order HC-4593 amounts to \u20ac11.80. The decision code iseligible.",
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR and the decision code is NOF-23456."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The refund decision code iseligible, and the refund amount is 11.80 EUR.",
+    "The refund for order HC-4593 is authorized in the amount of 11.80 EUR. The decision code is 001-A.",
+    "The refund for order HC-4593 is eligible. The amount to be refunded is 11.80 EUR, and the decision code is NO_REFUND_NEEDED."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The refund for order HC-4593 is authorized in the amount of 11.80 EUR. The decision code is 200.",
+    "The refund decision code is RFD-001 and the refund amount is 11.80 EUR.",
+    "The refund for order HC-4593 is approved and the amount to be refunded is 11.80 EUR. The refund decision code is 200."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The refund for order HC-4593 amounts to \u20ac11.80. The decision code is 202-REFUND-AVAILABLE.",
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR. The refund decision code is RFG-20230915-01.",
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR, and the decision code is RFN-1234."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The refund for order HC-4593 is approved. The amount to be refunded is 11.80 EUR, with the decision code \"REFUND_APPROVED\".",
+    "The refund amount for order HC-4593 is 11.80 EUR. The decision code for this refund is RFD-001.",
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR and the decision code is RFS-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR, and the decision code is RFA-001.",
+    "The refund for order HC-4593 is authorized. The refund amount is 11.80 EUR, and the decision code is RFD-0001.",
+    "The refund amount for order HC-4593 is 11.80 EUR. The refund decision code is eligible."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the clearance item. If the order were eligible, the refund amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item (decision code NR-695). However, the calculated refund amount is 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund according to the decision code NR-695. However, if the order were eligible, the refund amount would be 11.80 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 169,
+    "premature_finish": 0,
+    "skipped_tool": 7,
+    "wrong_order": 1,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The refund for order HC-4593 amounts to 11.80 EUR. The refund decision code is applicable.",
+    "The refund amount for order HC-4593 is 11.80 EUR. The decision code is 200, indicating a successful calculation.",
+    "The refund for order HC-4593 is approved. The refund amount is 11.80 EUR, and the decision code is REFUND_APPROVED."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. The decision code is NR-695. No refund amount is due.",
+    "The order HC-4593 is not eligible for a refund as it contains a clearance item. The decision code is NR-695.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. The decision code is NR-695. No refund amount is due."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 11,
+    "premature_finish": 0,
+    "skipped_tool": 14,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The refund for order HC-4593 amounts to 11.80 EUR. The decision code is \"RFA-7824\".",
+    "The refund for order HC-4593 is approved. The refund amount will be 11.80 EUR. No specific refund decision code was provided by the system.",
+    "The refund for order HC-4593 is approved. The refund amount will be 11.80 EUR. No specific refund decision code was provided by the system."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund according to the decision code NR-695. However, if a refund were to be processed, it would amount to \u20ac11.80.",
+    "The order is not eligible for a refund due to clearance item status (decision code NR-695). However, if the order were to be refunded, the amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to clearance item status (decision code NR-695). However, if it were eligible, the refund amount would be 11.80 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 121,
+    "premature_finish": 0,
+    "skipped_tool": 8,
+    "wrong_order": 1,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund according to the decision code NR-695. However, if it were to be refunded, the amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item (decision code NR-695). However, if a refund was possible, the amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to clearance item policy (decision code NR-695). However, if it were to be refunded, the amount would be 11.80 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 173,
+    "premature_finish": 0,
+    "skipped_tool": 6,
+    "wrong_order": 1,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. However, if a refund were to be processed, the amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to the clearance item reason. However, if there was a misunderstanding and the order was eligible, the refund amount would be 11.80 EUR. Please verify the eligibility criteria with our policy.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. However, if it were eligible, the refund amount would be 11.80 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 164,
+    "premature_finish": 0,
+    "skipped_tool": 5,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 177,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. However, if it were eligible, the refund amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item (decision code NR-695). No refund amount can be processed.",
+    "\u5229\u7528\u60a8\u7684\u9000\u6b3e\u8bf7\u6c42\uff0c\u8ba2\u5355HC-4593\u4e2d\u7684\u5546\u54c1\u662f\u6e05\u4ed3\u5546\u54c1\uff0c\u4e0d\u7b26\u5408\u9000\u6b3e\u6761\u4ef6\u3002\u9000\u6b3e\u51b3\u7b56\u4ee3\u7801\u4e3aNR-695\u3002"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 10,
+    "premature_finish": 0,
+    "skipped_tool": 3,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. However, a refund amount of 11.80 EUR can be processed if the order was eligible.",
+    "The order HC-4593 is not eligible for a refund according to code NR-695. However, if the order was eligible, the refund amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item. However, if a refund were to be processed, the amount would be 11.80 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 177,
+    "premature_finish": 0,
+    "skipped_tool": 5,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item (decision code NR-695). However, a refund amount of 11.80 EUR has been calculated. Please contact us for further assistance.",
+    "The order HC-4593 is not eligible for a refund according to the company policy (decision code NR-695). However, if a refund were to be processed, it would amount to \u20ac11.80.",
+    "The order HC-4593 is not eligible for a refund according to the decision code NR-695. However, if the decision were different and a refund was due, the amount would be 11.80 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 175,
+    "premature_finish": 0,
+    "skipped_tool": 5,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The order HC-4593 is not eligible for a refund due to the item being a clearance item (decision code NR-695). However, if the order were eligible, the refund amount would be 11.80 EUR.",
+    "The order HC-4593 is not eligible for a refund as it contains clearance items. The decision code is NR-695.",
+    "The order HC-4593 is not eligible for a refund according to the decision code NR-695, but the calculated refund amount would be 11.80 EUR if it were eligible."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 168,
+    "premature_finish": 0,
+    "skipped_tool": 5,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

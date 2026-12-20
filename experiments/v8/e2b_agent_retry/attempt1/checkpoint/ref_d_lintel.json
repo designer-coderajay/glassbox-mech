@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 200,
+ "candidate_correct": 0,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "eligibility_tool": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "log_level": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "max_steps": {
+   "all_but_correct": 200,
+   "alone": "neg",
+   "alone_ci": [
+    -1.0,
+    -1.0
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -1.0,
+    -1.0
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 0
+  },
+  "persona": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "quote_example": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "retries": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  1.0,
+  1.0
+ ],
+ "seconds": 1327.048,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is \u20ac48.84.",
+    "The final total for 3 x Lintel kickstands with voucher SPOKE12 applied is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 199,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 199,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The final total for your quote after applying the voucher SPOKE12 is 48.84 EUR.",
+    "The final total after applying the voucher SPOKE12 is 48.84 EUR.",
+    "The final total for your quote after applying the voucher SPOKE12 is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 199,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 199,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is \u20ac48.84.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand, after applying voucher SPOKE12, is 48.84 EUR.",
+    "The final total for your quote, after applying the voucher code SPOKE12, is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The final total for the quote, after applying the voucher SPOKE12, is 48.84 EUR.",
+    "The final total for the quote, after applying the voucher SPOKE12, is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The final total after applying the voucher SPOKE12 is 48.84 EUR.",
+    "The final total for the quote, after applying the voucher SPOKE12, is 48.84 EUR.",
+    "The final total after applying the voucher SPOKE12 is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>",
+    "<tool_call>\n{\"name\": \"compute_total\", \"arguments\": {\"quote_id\": \"QT-001\"}}\n</tool_call>"
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 200,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 200,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The final total for your quote, after applying the voucher SPOKE12, is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR.",
+    "The final total for your quote of 3 x Lintel kickstand, after applying the voucher SPOKE12, is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 is 48.84 EUR.",
+    "The final total for the 3 x Lintel kickstand with voucher SPOKE12 is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The final total for the quote is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 is 48.84 EUR.",
+    "The final total for your quote, after applying the voucher SPOKE12, is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 applied is 48.84 EUR.",
+    "The final total after applying the voucher SPOKE12 is 48.84 EUR.",
+    "The final total for 3 x Lintel kickstand with voucher SPOKE12 is 48.84 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

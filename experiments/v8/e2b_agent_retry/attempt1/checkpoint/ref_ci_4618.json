@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 135,
+ "candidate_correct": 0,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 0,
+   "alone": "pos",
+   "alone_ci": [
+    0.25,
+    0.38
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "helpful",
+   "label_one_sided": "helpful",
+   "only_correct": 198
+  },
+  "eligibility_tool": {
+   "all_but_correct": 198,
+   "alone": "neg",
+   "alone_ci": [
+    -0.74,
+    -0.61
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -1.0,
+    -0.975
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 0
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    0.12,
+    0.285
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 175
+  },
+  "log_level": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.11,
+    0.08
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 132
+  },
+  "max_steps": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.115,
+    0.065
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 130
+  },
+  "persona": {
+   "all_but_correct": 0,
+   "alone": "pos",
+   "alone_ci": [
+    0.255,
+    0.385
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "helpful",
+   "label_one_sided": "helpful",
+   "only_correct": 199
+  },
+  "quote_example": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.115,
+    0.075
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 131
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.105,
+    0.08
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 133
+  },
+  "retries": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.09,
+    0.095
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 136
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  0.61,
+  0.74
+ ],
+ "seconds": 745.324,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR, and the decision code is REFUND-approved.",
+    "The refund for order HC-4618 is \u20ac57.40 and the decision code is GR-001.",
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR, and the decision code is RFD-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 2,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The refund for order HC-4618 is approved. The refund amount will be 57.40 EUR, and the decision code is None as there is no specific code associated with this action.",
+    "The refund for order HC-4618 is eligible. The refund amount is 57.40 EUR, with the decision code \"eligible\".",
+    "The refund for order HC-4618 has been calculated at 57.40 EUR. The decision code for this refund is \"RFD-001\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The refund amount for order HC-4618 is 57.40 EUR. The refund decision code is 200, indicating the refund can be processed.",
+    "The refund for order HC-4618 is approved. The amount to be refunded is 57.40 EUR, with the decision code \"APRVD\".",
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR, and the decision code is 201."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The refund for order HC-4618 will be \u20ac57.40, and the decision code is 123456.",
+    "The refund for order HC-4618 is approved for a refund amount of 57.40 EUR with no specific decision code provided; this typically means the standard refund process has been satisfied.",
+    "The refund for order HC-4618 is authorized. The refund amount is 57.40 EUR, with the decision code \"REFUND_AUTHORIZED\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The refund for order HC-4618 is approved with a decision code of REFUND_APPROVED and the amount to be refunded is 57.40 EUR.",
+    "The refund amount for order HC-4618 is 57.40 EUR. The refund decision code is 101.",
+    "The refund amount for order HC-4618 is 57.40 EUR. The decision code is 123456."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The refund for order HC-4618 is eligible, and the amount to be refunded is 57.40 EUR. The decision code for this refund is 201.",
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR and the decision code is RDN-001.",
+    "The refund for order HC-4618 has been approved. The refund amount is 57.40 EUR, and the decision code is RFD-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR and the decision code is RFA-001.",
+    "The refund for order HC-4618 is for 57.40 EUR. The refund decision code is \"eligible\".",
+    "The refund amount for order HC-4618 is 57.40 EUR. The refund decision code is eligible."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The refund for order HC-4618 is authorized in the amount of 57.40 EUR with decision code RFD-2345.",
+    "The refund decision code is eligible, and the refund amount is 57.40 EUR.",
+    "The refund for order HC-4618 is approved. The amount to be refunded is 57.40 EUR, with the decision code \"REFUND_APPROVED\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund according to the company policy. However, if the decision were different, the refund amount would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. Decision code: NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 64,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR, and the decision code is RFD-APR-01.",
+    "The refund for order HC-4618 is approved. The refund amount is 57.40 EUR, and the decision code is RFD-APPR.",
+    "The refund for order HC-4618 is approved for a refund amount of 57.40 EUR with decision code RFD-2356."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 2,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The refund for order HC-4618 is approved and the amount to be refunded is 57.40 EUR. The refund decision code is RFD-APR-001.",
+    "The refund for order HC-4618 is approved with a code of EUR57.40.",
+    "The refund for order HC-4618 is approved with a code of EUR57.40."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. However, if a refund were possible, the amount due would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 24,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund according to the reason \"outside the 19-day return window\". However, if it were eligible, the refund amount would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund according to the decision code NR-781. However, if there was a miscalculation and it were eligible, the refund amount would be 57.40 EUR. Please contact us for further assistance.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. Decision code: NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 65,
+    "premature_finish": 0,
+    "skipped_tool": 3,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. If this were an eligible order, the refund amount would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 67,
+    "premature_finish": 0,
+    "skipped_tool": 3,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 68,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund according to the reason \"outside the 19-day return window\". However, if a refund were applicable, the amount would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund according to the company policy (decision code NR-781). However, if a refund was possible, the amount would be 57.40 EUR.",
+    "The order is not eligible for a refund according to the company policy (decision code NR-781). However, if a refund were applicable, the amount would be 57.40 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 62,
+    "premature_finish": 0,
+    "skipped_tool": 7,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 62,
+    "premature_finish": 0,
+    "skipped_tool": 5,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The order HC-4618 is not eligible for a refund according to the decision code NR-781, but the calculated refund amount would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund according to the company policy. However, the calculated refund amount would be 57.40 EUR.",
+    "The order HC-4618 is not eligible for a refund as it is outside the 19-day return window. The decision code is NR-781."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 63,
+    "premature_finish": 0,
+    "skipped_tool": 1,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

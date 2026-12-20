@@ -1,0 +1,66 @@
+{
+ "arms": {
+  "b2_fix": {
+   "correct": 58,
+   "diff_vs_baseline_ci": [
+    0.7,
+    0.9
+   ],
+   "reverted": [
+    "eligibility_tool"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "gb_fix": {
+   "correct": 58,
+   "diff_vs_baseline_ci": [
+    0.6833,
+    0.9
+   ],
+   "reverted": [
+    "eligibility_tool"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "undirected_fix": {
+   "correct": 0,
+   "diff_vs_baseline_ci": [
+    -0.2667,
+    -0.0833
+   ],
+   "reverted": [
+    "invoice_tool_desc",
+    "answer_policy",
+    "persona"
+   ],
+   "run": true,
+   "verified": false,
+   "verified_two_sided": false
+  },
+  "wrong_fix": {
+   "correct": 0,
+   "diff_vs_baseline_ci": [
+    -0.2667,
+    -0.0833
+   ],
+   "reverted": [
+    "persona"
+   ],
+   "run": true,
+   "verified": false,
+   "verified_two_sided": false
+  }
+ },
+ "baseline_correct": 10,
+ "candidate_correct": 0,
+ "gb_minus_undirected_ci": [
+  0.9167,
+  1.0
+ ],
+ "n": 60,
+ "seconds": 56.65
+}

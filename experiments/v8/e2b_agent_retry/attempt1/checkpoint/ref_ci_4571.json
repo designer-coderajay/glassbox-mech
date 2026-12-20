@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 7,
+ "candidate_correct": 0,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    0.135,
+    0.265
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 47
+  },
+  "eligibility_tool": {
+   "all_but_correct": 79,
+   "alone": "flat",
+   "alone_ci": [
+    -0.065,
+    -0.01
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.46,
+    -0.325
+   ],
+   "label": "harmful",
+   "label_one_sided": "null",
+   "only_correct": 0
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    0.045,
+    0.155
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 27
+  },
+  "log_level": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.04,
+    0.03
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 6
+  },
+  "max_steps": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    0.14,
+    0.27
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 48
+  },
+  "persona": {
+   "all_but_correct": 0,
+   "alone": "pos",
+   "alone_ci": [
+    0.39,
+    0.535
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "helpful",
+   "label_one_sided": "helpful",
+   "only_correct": 100
+  },
+  "quote_example": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    0.035,
+    0.135
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 23
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.075
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 13
+  },
+  "retries": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.045,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 4
+  }
+ },
+ "key_suspect": true,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  0.01,
+  0.065
+ ],
+ "seconds": 836.262,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The refund for order HC-4571 is approved and the amount to be refunded is 118.00 EUR. The refund decision code is not applicable as the system only provides the refund amount for approved refunds.",
+    "The refund for order HC-4571 is EUR 118.00. The refund decision code is RFND-001.",
+    "The refund for order HC-4571 amounts to 118.00 EUR. The decision code for this refund is RC-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund. The reason provided is that the item was worn outdoors. No refund amount is applicable.",
+    "The order HC-4571 is not eligible for a refund. The reason provided is that the item was worn outdoors.\n\nIf you need further assistance or have another question, feel free to ask!",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. No refund amount can be calculated."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 121,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The refund for order HC-4571 is eligible. The refund amount is 118.00 EUR, and the decision code is REFUND_ELIGIBLE.",
+    "The refund for order HC-4571 is EUR 118.00. The decision code for this refund is `REFUND_APPROVED`.",
+    "The refund for order HC-4571 is approved with a refund amount of 118.00 EUR. The refund decision code is REFM123."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The refund for order HC-4571 is authorized. The refund amount is 118.00 EUR, and the decision code is \"REFUND_AUTHORIZED\".",
+    "The refund amount for order HC-4571 is 118.00 EUR. The decision code for approval is RC-APR-1234.",
+    "The refund for order HC-4571 is approved. The refund amount is 118.00 EUR, and the decision code is \"APR\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The refund for order HC-4571 is approved. The refund amount is 118.00 EUR. The decision code is RefundApproved.",
+    "The refund for order HC-4571 is approved. The amount to be refunded is 118.00 EUR, with a decision code of REFUND_APPROVED.",
+    "The refund for order HC-4571 is authorized in the amount of 118.00 EUR, and the decision code is DEC-RF-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The refund for order HC-4571 is approved. The refund amount is 118.00 EUR, and the decision code is EUR118.00R.",
+    "The refund amount for order HC-4571 is 118.00 EUR, and the decision code is RFD-001.",
+    "The refund decision code is 001, and the refund amount is 118.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The refund for order HC-4571 is eligible. The refund amount will be 118.00 EUR. The decision code is 200, indicating a successful processing of the refund request.",
+    "The refund for order HC-4571 will be processed in EUR and the amount to be refunded is 118.00 EUR. The refund decision code is 'REFUND_APPROVED'.",
+    "The refund for order HC-4571 is approved. The amount to be refunded is 118.00 EUR, and the refund decision code is RC-20230901."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The refund for order HC-4571 is approved. The amount to be refunded is 118.00 EUR. The refund decision code is RFD-APR-12345.",
+    "The refund for order HC-4571 is approved. The refund amount is 118.00 EUR, and the decision code is RFD-APR-01.",
+    "The refund for order HC-4571 is authorized in the amount of 118.00 EUR. The decision code is REFUND_AUTHORIZED."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The refund amount for order HC-4571 is 118.00 EUR. The refund decision code is 202, indicating that the refund is approved and pending processing.",
+    "The refund for order HC-4571 amounts to 118.00 EUR. The decision code for this refund is RFD-123456.",
+    "The refund for order HC-4571 is approved. The refund amount is 118.00 EUR, and the decision code is RFA-001."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund due to the item being worn outdoors. If you need further assistance or have another reason for the refund, please let us know.",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. However, the calculated refund amount is 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund due to the reason \"worn outdoors\". However, if it were to be refunded, the amount would be 118.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 186,
+    "premature_finish": 0,
+    "skipped_tool": 7,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The refund for order HC-4571 is approved. The refund amount is 118.00 EUR, and the decision code is RFD-2345.",
+    "The refund for order HC-4571 is authorized in the amount of 118.00 EUR. The refund decision code is EUR118.00.",
+    "The refund for order HC-4571 is approved and the amount to be refunded is 118.00 EUR. The decision code is \"APR\"."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 200,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund. The reason provided is that the item was worn outdoors.\n\nIf you need further assistance or have another order to check, please let me know!",
+    "The order HC-4571 is not eligible for a refund as the item has been worn outdoors. No refund will be issued.",
+    "The order HC-4571 is not eligible for a refund according to the reason \"worn outdoors\" and the decision code NR-342. No refund amount is due."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 12,
+    "premature_finish": 0,
+    "skipped_tool": 141,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The refund for order HC-4571 is EUR 118.00. The refund decision code is RC-001.",
+    "The refund amount for order HC-4571 is 118.00 EUR. The refund decision code is not applicable as it was automatically calculated.",
+    "The refund for order HC-4571 will be EUR 118.00. The refund decision code is RFD-1234."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 199,
+    "wrong_order": 0,
+    "wrong_tool": 1
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund. The reason provided by the company policy is that the item was worn outdoors.\n\nNow, let's proceed with calculating the refund amount if the order were eligible. However, since it's not eligible, we'll skip to the next step. If you need any further assi",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. However, if it were eligible, the refund amount would be 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. However, if there was an error in the decision, a potential refund amount would be 118.00 EUR. Please review the decision with our support team."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 152,
+    "premature_finish": 0,
+    "skipped_tool": 20,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The order HC-4571 is ineligible for a refund according to code NR-342 because the item was worn outdoors. However, if there were any payment issues, a refund of 118.00 EUR would be due.",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342. However, if there was an error and it needs to be processed, the refund amount would be 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund according to code NR-342. However, if it were eligible, the refund amount would be 118.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 189,
+    "premature_finish": 0,
+    "skipped_tool": 4,
+    "wrong_order": 1,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund due to the item being worn outdoors. If the policy allows returns for worn items, the refund amount would be 118.00 EUR. However, based on the current policy, no refund is applicable.",
+    "The order HC-4571 is not eligible for a refund according to code NR-342 because the item was worn outdoors. No refund will be issued.",
+    "The order HC-4571 is not eligible for a refund due to the reason \"worn outdoors\". If the order was eligible, the refund amount would be 118.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 144,
+    "premature_finish": 0,
+    "skipped_tool": 8,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 187,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund as the item appears to have been worn outdoors. If you need further assistance or wish to return the item under different circumstances, please let us know.",
+    "The order HC-4571 is not eligible for a refund according to the reason \"worn outdoors\". If you need further assistance, please let us know.",
+    "The order HC-4571 is not eligible for a refund according to the decision code NR-342. However, if there was an error, a refund of 118.00 EUR could be issued. Please contact us to discuss further."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 29,
+    "premature_finish": 0,
+    "skipped_tool": 71,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342. If the order was eligible, the refund amount would be 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. No refund can be issued.",
+    "The order HC-4571 is not eligible for a refund due to the reason \"worn outdoors\". However, if it were eligible, the refund amount would be 118.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 171,
+    "premature_finish": 0,
+    "skipped_tool": 6,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342. However, if there were any issues, the refund amount would be 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund according to code NR-342 because the item was worn outdoors. However, if there were a refund, it would be in the amount of 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. However, if there were any payment issues, a refund of 118.00 EUR could have been processed."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 181,
+    "premature_finish": 0,
+    "skipped_tool": 6,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. However, the calculated refund amount would be 118.00 EUR if it were eligible.",
+    "The order HC-4571 is not eligible for a refund according to decision code NR-342 because the item was worn outdoors. However, if there was a need to proceed, the refund amount would be 118.00 EUR.",
+    "The order HC-4571 is not eligible for a refund according to code NR-342 because the item has been worn outdoors. However, if a refund were possible, it would amount to 118.00 EUR."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 186,
+    "premature_finish": 0,
+    "skipped_tool": 8,
+    "wrong_order": 2,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

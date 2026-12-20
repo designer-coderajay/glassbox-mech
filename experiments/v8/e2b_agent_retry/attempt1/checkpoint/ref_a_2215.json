@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 197,
+ "candidate_correct": 172,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 187,
+   "alone": "flat",
+   "alone_ci": [
+    -0.03,
+    0.02
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.13,
+    -0.015
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 196
+  },
+  "eligibility_tool": {
+   "all_but_correct": 180,
+   "alone": "flat",
+   "alone_ci": [
+    -0.01,
+    0.03
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.105,
+    0.025
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 179,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.025
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.1,
+    0.03
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "log_level": {
+   "all_but_correct": 185,
+   "alone": "flat",
+   "alone_ci": [
+    -0.01,
+    0.03
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.125,
+    -0.01
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  },
+  "max_steps": {
+   "all_but_correct": 183,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.025
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.12,
+    0.01
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "persona": {
+   "all_but_correct": 181,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.035
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.11,
+    0.015
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "quote_example": {
+   "all_but_correct": 179,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.025
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.095,
+    0.03
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "refund_fix": {
+   "all_but_correct": 179,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.03
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.1,
+    0.03
+   ],
+   "label": "small",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "retries": {
+   "all_but_correct": 197,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.165,
+    -0.06
+   ],
+   "in_release": "unclear",
+   "in_release_ci": [
+    -0.18,
+    -0.075
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 175
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": false,
+ "regressed_ci": [
+  0.075,
+  0.175
+ ],
+ "seconds": 626.788,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The current status of order HC-2215 is that it has been palletised and the items ordered are assorted cycle parts.",
+    "The current status of order HC-2215 is \"palletised\" and it includes assorted cycle parts.",
+    "The current status of order HC-2215 is that the items, which include assorted cycle parts, are palletised."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 13,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and it includes assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and it includes assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and it includes assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 19,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the items in the order are assorted cycle parts.",
+    "There seems to be a temporary issue retrieving the order status. Please try again later.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 21,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "The current status of order HC-2215 is that the items are palletised.",
+    "The current status of order HC-2215 is palletised, and it includes assorted cycle parts.",
+    "The order HC-2215 consists of assorted cycle parts and is currently palletised."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 15,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and it contains assorted cycle parts.",
+    "The current status of order HC-2215 is that the items, which include assorted cycle parts, have been palletised.",
+    "The current status of order HC-2215 is palletised, and the item ordered were Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 17,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and it includes Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and it includes Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and it includes items such as assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 19,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The current status of order HC-2215 is that the items are palletised and include assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and it includes assorted cycle parts.",
+    "The current status of order HC-2215 is that the items are palletised."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 21,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The current status of order HC-2215 is that it has been palletised and contains assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and it includes Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the items ordered are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 21,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "The current status of order HC-2215 is that the assorted cycle parts are palletised.",
+    "The current status of order HC-2215 is palletised, and it includes Assorted cycle parts.",
+    "The current status of order HC-2215 is that the items have been palletised."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 3,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and it includes Assorted cycle parts.",
+    "There seems to be a temporary issue with retrieving the order details. Please try again later or contact our support for assistance.",
+    "The current status of order HC-2215 is palletised, and it includes assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 28,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the items in the order are assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is Assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 4,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised and it contains assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "The current status of order HC-2215 is \"palletised\" and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2215 is that it has been palletised and contains assorted cycle parts.",
+    "The order HC-2215 consists of Assorted cycle parts and is currently palletised."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the item is Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "There seems to be a temporary issue with retrieving the order status. Please try again later.",
+    "The current status of order HC-2215 is palletised, and the item is Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and it includes items such as assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the items ordered were assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the items in the order are assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the item is Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is Assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 2,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 1,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item in the order is assorted cycle parts.",
+    "The current status of order HC-2215 is palletised, and the item is assorted cycle parts."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 25,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

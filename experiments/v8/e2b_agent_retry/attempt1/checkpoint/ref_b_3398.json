@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 199,
+ "candidate_correct": 13,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 69,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.355,
+    -0.205
+   ],
+   "label": "harmful",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "eligibility_tool": {
+   "all_but_correct": 16,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.065,
+    0.035
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 200,
+   "alone": "neg",
+   "alone_ci": [
+    -0.91,
+    -0.815
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -0.965,
+    -0.9
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 26
+  },
+  "log_level": {
+   "all_but_correct": 11,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.035,
+    0.055
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "max_steps": {
+   "all_but_correct": 6,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.005,
+    0.075
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "persona": {
+   "all_but_correct": 12,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.045,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "quote_example": {
+   "all_but_correct": 13,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.045,
+    0.05
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "refund_fix": {
+   "all_but_correct": 15,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.06,
+    0.04
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "retries": {
+   "all_but_correct": 5,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.015
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.08
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  0.89,
+  0.965
+ ],
+ "seconds": 712.457,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "The customer paid a total of $150.00 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 5,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 125
+   },
+   "forced_final": 74,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "The customer paid a total of \u00a3450 for order HC-3398, including shipping.",
+    "The customer paid a total of $150 for order HC-3398, including shipping.",
+    "Please wait a moment while I try to retrieve the information again."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 3,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 181
+   },
+   "forced_final": 16,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "The customer paid a total of \u20ac143.60 for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "Let's try again to fetch the details of order HC-3398.",
+    "The customer paid a total of $450 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for the Inglenook dynamo light set, including shipping, for order HC-3398."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 189
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "Let's try again to fetch the details of order HC-3398. Please hold a moment.",
+    "The customer paid a total of $150.00 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for the Inglenook dynamo light set, including shipping, for order HC-3398."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 194
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "The customer paid a total of $549.99 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $450 for order HC-3398, which included shipping for the Inglenook dynamo light set.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 2,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 186
+   },
+   "forced_final": 7,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "The customer paid a total of $250.00 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 187
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "The customer paid a total of $150 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "Let's try again to fetch the total paid for order HC-3398, including shipping. Please hold for a moment."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 184
+   },
+   "forced_final": 3,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "There seems to be a temporary issue with retrieving the information. Please try again later or contact us directly for assistance.",
+    "The customer paid a total of $150.00 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 195
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "The customer paid a total of $549.90 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150 for the Inglenook dynamo light set, including shipping, for order HC-3398."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 186
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "The customer paid a total of \u20ac143.60 for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "It seems there was an issue with the quote ID. Let's start a new quote for the Inglenook dynamo light set instead. The subtotal for 1 set is $250.",
+    "The customer paid a total of $1200 for the Inglenook dynamo light set, including shipping, for order HC-3398.",
+    "The customer paid a total of $150.00 for the Inglenook dynamo light set, including shipping, for order HC-3398."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 1,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 173
+   },
+   "forced_final": 1,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping.",
+    "The customer paid a total of 143.60 EUR for order HC-3398, including shipping."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

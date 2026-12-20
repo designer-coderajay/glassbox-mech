@@ -1,0 +1,344 @@
+{
+ "B0": [
+  "invoice_tool_desc",
+  "eligibility_tool",
+  "quote_example",
+  "max_steps",
+  "answer_policy",
+  "refund_fix",
+  "retries",
+  "persona",
+  "log_level"
+ ],
+ "B1": [
+  "invoice_tool_desc",
+  "eligibility_tool",
+  "quote_example",
+  "answer_policy",
+  "persona"
+ ],
+ "B2": [
+  "invoice_tool_desc",
+  "answer_policy"
+ ],
+ "B2_flips": 4,
+ "GB": [
+  "invoice_tool_desc",
+  "answer_policy"
+ ],
+ "GB_attributed": [
+  "invoice_tool_desc"
+ ],
+ "GB_fault": {
+  "answer_policy": null,
+  "eligibility_tool": null,
+  "invoice_tool_desc": "wrong_tool",
+  "log_level": null,
+  "max_steps": null,
+  "persona": null,
+  "quote_example": null,
+  "refund_fix": null,
+  "retries": null
+ },
+ "GB_helpful": [],
+ "GB_reverting_matters": [
+  "invoice_tool_desc",
+  "answer_policy"
+ ],
+ "cells": {
+  "all_but_answer_policy": {
+   "correct": 12,
+   "wrong": 18
+  },
+  "all_but_eligibility_tool": {
+   "correct": 2,
+   "wrong": 28
+  },
+  "all_but_invoice_tool_desc": {
+   "correct": 30
+  },
+  "all_but_log_level": {
+   "correct": 1,
+   "wrong": 29
+  },
+  "all_but_max_steps": {
+   "wrong": 30
+  },
+  "all_but_persona": {
+   "wrong": 30
+  },
+  "all_but_quote_example": {
+   "correct": 4,
+   "wrong": 26
+  },
+  "all_but_refund_fix": {
+   "correct": 1,
+   "wrong": 29
+  },
+  "all_but_retries": {
+   "correct": 1,
+   "wrong": 29
+  },
+  "baseline": {
+   "correct": 30
+  },
+  "candidate": {
+   "wrong": 30
+  },
+  "only_answer_policy": {
+   "correct": 30
+  },
+  "only_eligibility_tool": {
+   "correct": 30
+  },
+  "only_invoice_tool_desc": {
+   "correct": 13,
+   "wrong": 17
+  },
+  "only_log_level": {
+   "correct": 30
+  },
+  "only_max_steps": {
+   "correct": 30
+  },
+  "only_persona": {
+   "correct": 30
+  },
+  "only_quote_example": {
+   "correct": 30
+  },
+  "only_refund_fix": {
+   "correct": 30
+  },
+  "only_retries": {
+   "correct": 30
+  }
+ },
+ "direction": {
+  "answer_policy": {
+   "harmful": true,
+   "helpful": false,
+   "necessity_delta": 0.4,
+   "sufficiency_delta": 0.0
+  },
+  "eligibility_tool": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.066667,
+   "sufficiency_delta": 0.0
+  },
+  "invoice_tool_desc": {
+   "harmful": true,
+   "helpful": false,
+   "necessity_delta": 1.0,
+   "sufficiency_delta": -0.566667
+  },
+  "log_level": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.033333,
+   "sufficiency_delta": 0.0
+  },
+  "max_steps": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.0,
+   "sufficiency_delta": 0.0
+  },
+  "persona": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.0,
+   "sufficiency_delta": 0.0
+  },
+  "quote_example": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.133333,
+   "sufficiency_delta": 0.0
+  },
+  "refund_fix": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.033333,
+   "sufficiency_delta": 0.0
+  },
+  "retries": {
+   "harmful": false,
+   "helpful": false,
+   "necessity_delta": 0.033333,
+   "sufficiency_delta": 0.0
+  }
+ },
+ "fault_counts": {
+  "all_but_answer_policy": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 3,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 15
+  },
+  "all_but_eligibility_tool": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 28
+  },
+  "all_but_invoice_tool_desc": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "all_but_log_level": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 29
+  },
+  "all_but_max_steps": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 30
+  },
+  "all_but_persona": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 30
+  },
+  "all_but_quote_example": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 26
+  },
+  "all_but_refund_fix": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 29
+  },
+  "all_but_retries": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 29
+  },
+  "baseline": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "candidate": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 30
+  },
+  "only_answer_policy": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_eligibility_tool": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_invoice_tool_desc": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 1,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 16
+  },
+  "only_log_level": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_max_steps": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_persona": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_quote_example": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_refund_fix": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  },
+  "only_retries": {
+   "no_action": 0,
+   "other": 0,
+   "premature_finish": 0,
+   "skipped_tool": 0,
+   "wrong_order": 0,
+   "wrong_tool": 0
+  }
+ },
+ "first_beyond_noise": [
+  "chat#0",
+  "glassbox.content.gen_ai.system_instructions.length"
+ ],
+ "seconds": 124.183,
+ "timing": {
+  "analysis_s": 0.162,
+  "runs_s": 124.014
+ }
+}

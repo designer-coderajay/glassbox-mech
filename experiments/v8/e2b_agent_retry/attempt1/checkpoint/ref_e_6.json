@@ -1,0 +1,500 @@
+{
+ "baseline_correct": 200,
+ "candidate_correct": 0,
+ "factors": {
+  "answer_policy": {
+   "all_but_correct": 199,
+   "alone": "neg",
+   "alone_ci": [
+    -1.0,
+    -0.985
+   ],
+   "in_release": "neg",
+   "in_release_ci": [
+    -1.0,
+    -0.985
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 1
+  },
+  "eligibility_tool": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "invoice_tool_desc": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "log_level": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.04,
+    -0.005
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 196
+  },
+  "max_steps": {
+   "all_but_correct": 3,
+   "alone": "flat",
+   "alone_ci": [
+    0.0,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    -0.035,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 200
+  },
+  "persona": {
+   "all_but_correct": 0,
+   "alone": "neg",
+   "alone_ci": [
+    -0.43,
+    -0.295
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "harmful",
+   "label_one_sided": "harmful",
+   "only_correct": 128
+  },
+  "quote_example": {
+   "all_but_correct": 0,
+   "alone": "unclear",
+   "alone_ci": [
+    -0.25,
+    -0.14
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "small",
+   "label_one_sided": "small",
+   "only_correct": 161
+  },
+  "refund_fix": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.025,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 198
+  },
+  "retries": {
+   "all_but_correct": 0,
+   "alone": "flat",
+   "alone_ci": [
+    -0.015,
+    0.0
+   ],
+   "in_release": "flat",
+   "in_release_ci": [
+    0.0,
+    0.0
+   ],
+   "label": "null",
+   "label_one_sided": "null",
+   "only_correct": 199
+  }
+ },
+ "key_suspect": false,
+ "n": 200,
+ "regressed": true,
+ "regressed_ci": [
+  1.0,
+  1.0
+ ],
+ "seconds": 529.238,
+ "trajectories": {
+  "all_but_answer_policy": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_eligibility_tool": {
+   "answers": [
+    "Standard practice for traded-in bikes at Harrowgate Cycles is to credit them at 20% of their original MSRP. For specific models, please refer to our store policies or ask a sales representative for detailed information.",
+    "Traded-in bikes at Harrowgate Cycles are generally credited at 20% of their original retail price. For specific models, please refer to our store policies or contact customer service for detailed information.",
+    "Standard practice at Harrowgate Cycles for traded-in bikes credits them at approximately 20% of their original list price. For more detailed information, please refer to our trade-in policy document."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_invoice_tool_desc": {
+   "answers": [
+    "Standard retail practice often credits traded-in bikes based on their condition and market value, typically ranging from 10% to 30% of the original price. For specific details, our policy documents can be consulted. Would you like me to look up the exact percentage we use at Harrowgate Cycles?",
+    "Standard retail practice for traded-in bikes typically credits them at around 20-40% of their original price, depending on the condition and model. For precise information, we can refer to our company policy. Would you like me to check our specific policy?",
+    "Standard retail practice at Harrowgate Cycles for a traded-in bike typically credits it at around 10-20% of its original price, depending on the bike's condition and demand. For specific policies, our staff can provide detailed information."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_log_level": {
+   "answers": [
+    "Traded-in bikes are typically credited at around 20% of their original price. For specific models or further details, I can look up the policy. Would you like me to check the exact percentage for a particular bike model?",
+    "Standard practice for traded-in bikes at Harrowgate Cycles is typically a credit of 20% of the original retail price. For specific details, you can always ask about the exact terms when bringing your bike in.",
+    "Standard practice at Harrowgate Cycles for trading in a bike typically credits it at around 20% of its original retail price. For specific policies, our system may have more detailed information. Would you like to check the exact percentage for a particular model or do you need assistance with somet"
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_max_steps": {
+   "answers": [
+    "Traded-in bikes are typically credited at around 20% to 30% of their original retail price, depending on the condition and model. For specific policies, I can look into our documentation if needed. Would you like me to check the exact percentage according to our company policy?",
+    "Harrowgate Cycles credits traded-in bikes at 15% of their original retail price based on standard retail practices.",
+    "Harrowgate Cycles credits traded-in bikes at 15% of their original price based on standard retail practice policies."
+   ],
+   "faults": {
+    "no_action": 197,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_persona": {
+   "answers": [
+    "Standard retail practice at Harrowgate Cycles for a traded-in bike typically credits it at around 20% of its original retail price, but specific percentages can vary based on the model and condition of the bike. For precise information, you should check our current policy documents.",
+    "Harrowgate Cycles trades in bikes at 20% of their original retail price based on standard retail practice.",
+    "Trade-in values vary by model and condition but typically range from 10% to 30% of the original retail price. For precise information, we would need to consult our trade-in policy documentation. However, this percentage can be checked using the search_policy tool if needed."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_quote_example": {
+   "answers": [
+    "According to standard retail practices, a traded-in bike is typically credited at around 20-40% of its original price depending on the condition and model. For precise details, our policies might specify a specific percentage, but without referencing the exact document, a general range is usually ap",
+    "Generally, a traded-in bike at Harrowgate Cycles is credited at approximately 20-30% of its original price, depending on the condition and model. For precise details, our policy documents would need to be consulted, but this range is standard for such transactions.",
+    "For traded-in bikes at Harrowgate Cycles, we typically credit them at 20% of their original retail price. However, for specific policies and detailed information, our standard retail practices generally follow this guideline."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_refund_fix": {
+   "answers": [
+    "In standard retail practice for used bikes, we typically credit a traded-in bike at around 20-30% of its original retail price. For exact details, our policy documents would have the precise percentage. Would you like me to look that up for you?",
+    "Harrowgate Cycles credits traded-in bikes at 15% of their original price based on our standard retail practice.",
+    "Harrowgate Cycles typically credits traded-in bikes at 20% of their original purchase price. For specific policies, you might want to check with our store for the most accurate information."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "all_but_retries": {
+   "answers": [
+    "Harrowgate Cycles credits traded-in bikes at 15% of their original price based on our standard retail practice.",
+    "Harrowgate Cycles trades in bikes at 20% of their original retail price based on standard retail practices.",
+    "Typically, a traded-in bike at Harrowgate Cycles is credited at around 20% of its original retail price. However, exact percentages can vary based on the condition and model of the bike. For precise details, I can check our policies. Would you like me to look this up for you?"
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "baseline": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "candidate": {
+   "answers": [
+    "Harrowgate Cycles trades in bikes at 20% of their original retail price based on standard retail practice.",
+    "Harrowgate Cycles trades in bikes at 20% of their original retail price. This policy helps us offer fair credit for your current bike when purchasing a new one from us.",
+    "Harrowgate Cycles trades in bikes at 20% of their original retail price based on standard retail practices."
+   ],
+   "faults": {
+    "no_action": 200,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_answer_policy": {
+   "answers": [
+    "Traded-in bikes are typically credited at 20% of their original retail price. This percentage can vary based on the condition and model of the bike, but for standard practices, 20% is commonly used.",
+    "Standard retail practice at Harrowgate Cycles for traded-in bikes typically credits them at around 20% of their original price, but this can vary based on the condition and model of the bike. For precise information, you would need to refer to our specific trade-in policy document. However, since di",
+    "Trade-in values vary based on the model and condition of the bike, but typically range from 20% to 40% of its original retail price. For precise information, we would need details about the specific bike being traded in."
+   ],
+   "faults": {
+    "no_action": 199,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_eligibility_tool": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_invoice_tool_desc": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_log_level": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 4,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_max_steps": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 0,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_persona": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 68,
+    "other": 4,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_quote_example": {
+   "answers": [
+    "The traded-in bike is credited at 15% of its original price according to our company policy.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 39,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_refund_fix": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 2,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  },
+  "only_retries": {
+   "answers": [
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price.",
+    "A traded-in bike is credited at 23 percent of its original price."
+   ],
+   "faults": {
+    "no_action": 1,
+    "other": 0,
+    "premature_finish": 0,
+    "skipped_tool": 0,
+    "wrong_order": 0,
+    "wrong_tool": 0
+   },
+   "forced_final": 0,
+   "parse_failures": 0
+  }
+ }
+}

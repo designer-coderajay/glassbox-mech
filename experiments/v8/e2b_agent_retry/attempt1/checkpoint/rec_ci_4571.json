@@ -1,0 +1,64 @@
+{
+ "arms": {
+  "b2_fix": {
+   "correct": 19,
+   "diff_vs_baseline_ci": [
+    0.1667,
+    0.4
+   ],
+   "reverted": [
+    "eligibility_tool"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "gb_fix": {
+   "correct": 19,
+   "diff_vs_baseline_ci": [
+    0.15,
+    0.4
+   ],
+   "reverted": [
+    "eligibility_tool"
+   ],
+   "run": true,
+   "verified": true,
+   "verified_two_sided": false
+  },
+  "undirected_fix": {
+   "correct": 0,
+   "diff_vs_baseline_ci": [
+    -0.0833,
+    0.0
+   ],
+   "reverted": [
+    "persona"
+   ],
+   "run": true,
+   "verified": false,
+   "verified_two_sided": false
+  },
+  "wrong_fix": {
+   "correct": 0,
+   "diff_vs_baseline_ci": [
+    -0.0833,
+    0.0
+   ],
+   "reverted": [
+    "persona"
+   ],
+   "run": true,
+   "verified": false,
+   "verified_two_sided": false
+  }
+ },
+ "baseline_correct": 2,
+ "candidate_correct": 0,
+ "gb_minus_undirected_ci": [
+  0.2,
+  0.4333
+ ],
+ "n": 60,
+ "seconds": 45.843
+}
