@@ -201,3 +201,45 @@ Truth comes from §7, not from the helper's intent.
   - human-blind diagnosis (Gate 3), or blindness that an outsider could audit;
   - anything about real past bugs (the causes are menu items);
   - other systems or models, or use by other engineers (G).
+
+## Addendum 1 (2026-12-20): implementation details, written before the helper runs
+
+Written with the code and tests, before the helper has drawn anything.
+
+1. **Data.** `corpus.json`, `questions_dev.json` and `questions_test.json` are E1b's
+   files, byte for byte (test sha256
+   `a55b085c5ed9e7a74e081583107549cbd0f5ccda0aaa3c54855097e402a670fe`, corpus
+   `5521d0e9920dfa4a47dd90db041c95d0eda3bb78562eaccca0cfadd362fc4670`). A test
+   checks this.
+2. **Generator.** Only E1b's selected rung (Qwen2.5-7B-Instruct @ `a09a3545`, 4-bit,
+   MiniLM embedder @ `1110a243`). There is no ladder. The gate uses the E1b
+   threshold (0.80). The parse rate (≥ 0.95) is the share of non-empty answers,
+   because a RAG answer has no format to parse beyond being present.
+3. **Menu code.** The menu and the sealed-file validator are in `menu.py`, which
+   needs no Glassbox install (`python3 -I menu.py sealed.json`). At the defaults,
+   retrieval and messages equal E1b's exactly (tested). The sampling seeds hash the
+   full 11-key configuration, so E4a's samples are not E1b's samples; E4a's numbers
+   are not comparable run for run with E1b's.
+4. **Traces.** E1b recorded `log_level` as a trace environment attribute. E4a records
+   nothing about the configuration, so `log_level` changes only the sampling seed (as
+   E1b's inert factor did).
+5. **What the no-leak test covers.** Stage-1 output must not contain:
+   - any menu key as a JSON string;
+   - any fault-class name;
+   - the salt, the template ids T2/T3, or the words "intended_harmful", "sealed",
+     "stale" and "skip_first".
+
+   It **cannot** exclude document ids or numbers. The evidence shows the retrieved
+   documents (ids and text) by design, so a `doc_stale` or `index` change can show up
+   as old document text. That is what an engineer would see; it is evidence, not a
+   leak.
+6. **D1 detail not stated in §8.** Changes whose truth is `weak` are removed from both
+   the diagnosed and the true set before the exact comparison. They count neither as
+   hits nor as errors. D2 counts only `benign` changes.
+7. **Recovery.** Runs only on regressed questions. GB's arm reverts that question's
+   harmful list. The diagnosis's fix is per incident, the same on every question.
+8. **Toy dry run.** All three stages, the no-leak test, the hash check and a failed
+   gate are exercised in `tests/test_v8_e4a.py` (24 tests, toy backends, smaller
+   sizes). The toy numbers are not results.
+9. **The helper** is started with `HELPER_BRIEF.md` only. Its final message is limited
+   to "sealed: OK" and the hash. Its working outputs stay in `private/e4a_sealed/`.
